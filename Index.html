@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rose 🌹 Academy of Sciences</title>
+    <style>
+        /* Body and Overall Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8ff; /* Light Blue/White background for the page */
+            color: #333;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #007bff; /* Primary Deep Blue Background */
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        /* Main Container for Layout */
+        .container {
+            display: flex;
+            max-width: 1300px;
+            margin: 30px auto;
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Sidebar Styling (Left Column) */
+        .sidebar {
+            width: 300px;
+            background-color: #0056b3; /* Slightly darker blue for sidebar */
+            color: white;
+            padding: 30px 20px;
+            box-sizing: border-box;
+            border-right: 4px solid #ffc107; /* Golden-yellow accent */
+        }
+
+        .sidebar h3 {
+            border-bottom: 2px solid #fff; 
+            padding-bottom: 15px;
+            margin-top: 0;
+            font-size: 1.5em;
+            text-transform: capitalize;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            padding: 12px 0;
+            font-size: 1.1em;
+            cursor: pointer; /* Added pointer for better UX */
+            transition: all 0.3s; /* Smooth transition */
+            border-radius: 4px;
+        }
+
+        .sidebar ul li:hover {
+            background-color: #004085; 
+            padding-left: 15px; /* Increased hover shift */
+        }
+        
+        /* Address Styling inside Sidebar */
+        .address-box {
+            background-color: #17a2b8; /* Cyan color box */
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 40px;
+            font-size: 1em;
+            line-height: 1.6;
+        }
+
+        /* Main Content Styling (Right Column) */
+        .main-content {
+            flex-grow: 1;
+            padding: 40px;
+        }
+
+        .main-content h2 {
+            color: #007bff;
+            border-bottom: 3px solid #ccc;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+
+        .data-list li {
+            background-color: #f9f9f9;
+            padding: 15px;
+            margin-bottom: 12px;
+            border-left: 5px solid #007bff;
+            border-radius: 6px;
+            font-size: 1.1em;
+            list-style: none;
+        }
+
+        .data-list strong {
+            color: #28a745; /* Green for key points */
+            font-weight: 600;
+        }
+        
+        /* --- Responsiveness (Media Queries) --- */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column; /* Stack sidebar and main content vertically */
+                margin: 10px; /* Smaller margin on mobile */
+            }
+
+            .sidebar {
+                width: 100%; /* Sidebar takes full width */
+                padding: 20px 15px;
+                border-right: none;
+                border-bottom: 4px solid #ffc107; /* Move accent line to the bottom */
+            }
+
+            .main-content {
+                padding: 20px 15px; /* Smaller padding for main content */
+            }
+
+            header h1 {
+                font-size: 2em; /* Smaller font on small screens */
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Rose 🌹 Academy Of Sciences</h1>
+        <p>Director Name: Hafiz Muhammad Rashid</p>
+    </header>
+
+    <div class="container">
+        
+        <aside class="sidebar">
+            <h3>Academy Management System</h3>
+            <ul>
+                <li>📘 Student Records</li>
+                <li>💳 Fee Collection</li>
+                <li>📝 Attendance Tracking</li>
+                <li>🎓 Class Reports (1-12)</li>
+                <li>📈 Total Statistics</li>
+                <li>🗓️ Monthly Schedule</li>
+            </ul>
+            
+            <div class="address-box">
+                <strong>Campus Address:</strong><br>
+                RATER COLONY MALIK BILAL HOUSE
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <h2>Core Administrative Metrics</h2>
+            
+            <p style="font-size: 1.1em;">This section outlines the key parameters used for student and institutional management.</p>
+
+            <ul class="data-list">
+                <li>
+                    <strong>Student Name:</strong> Comprehensive details and enrollment status of each pupil.
+                </li>
+                <li>
+                    <strong>Student Fee:</strong> Current fee structure, payment history, and pending dues tracking.
+                </li>
+                <li>
+                    <strong>Student Attendance:</strong> Daily records and summary reports for student presence.
+                </li>
+                <li>
+                    <strong>Student Class (1-12):</strong> Data categorized by academic level, from Grade 1 up to Grade 12.
+                </li>
+                <li>
+                    <strong>Registered Students:</strong> Count and list of students newly enrolled in the current academic year.
+                </li>
+                <li>
+                    <strong>Total Students:</strong> The final, current strength of the entire Academy.
+                </li>
+                <li>
+                    <strong>Due Date (Attendance Monthly):</strong> The established monthly deadline for finalizing and submitting attendance records.
+                </li>
+            </ul>
+        </main>
+    </div>
+
+</body>
+</html>
